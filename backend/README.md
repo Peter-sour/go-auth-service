@@ -1,53 +1,17 @@
-# Project backend
+# backend
 
-One Paragraph of project description goes here
+Simple Go REST API - Framework: chi | Database: postgres
 
-## Getting Started
+## Quick Start
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
+1. Edit `.env` file
+2. Run: `make run`
 
-## MakeFile
+## API Endpoints
 
-Run build make command with tests
-```bash
-make all
-```
-
-Build the application
-```bash
-make build
-```
-
-Run the application
-```bash
-make run
-```
-Create DB container
-```bash
-make docker-run
-```
-
-Shutdown DB Container
-```bash
-make docker-down
-```
-
-DB Integrations Test:
-```bash
-make itest
-```
-
-Live reload the application:
-```bash
-make watch
-```
-
-Run the test suite:
-```bash
-make test
-```
-
-Clean up binary from the last build:
-```bash
-make clean
-```
+- `GET /` - Home
+- `GET /health` - Health
+- `GET /api/users` - Get all users
+- `POST /api/users` - Create user
+- `GET /api/users/{id}` - Get user
+- `DELETE /api/users/{id}` - Delete user
